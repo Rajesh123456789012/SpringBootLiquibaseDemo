@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001
+      author: Rajesh
+      changes:
+        - createTable:
+            tableName: user
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: name
+                  type: varchar(255)

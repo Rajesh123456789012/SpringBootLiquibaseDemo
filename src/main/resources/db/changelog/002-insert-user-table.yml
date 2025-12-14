@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002
+      author: dev
+      changes:
+        - insert:
+            tableName: user
+            columns:
+              - column:
+                  name: id
+                  valueNumeric: 1
+              - column:
+                  name: name
+                  value: Rajesh
